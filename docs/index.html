@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Breadth-first search · StudyOS</title>
+  <meta name="description" content="Predict the next node, watch the queue change and try the same graph from another starting point.">
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./study.css">
+  <script defer src="./engine/explain-motion.js"></script>
+  <script defer src="./engine/explain-walk.js"></script>
+  <script defer src="./course.js"></script>
+  <script defer src="./lesson.js"></script>
+  <script defer src="./player.js"></script>
+</head>
+<body>
+<header><div class="shell bar">
+  <div class="brand"><img src="mark.svg" alt="" width="42" height="35">StudyOS</div>
+  <span id="course"></span>
+  <button id="materials" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><path d="M3 6a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 10h18"/></svg>Course materials</button>
+</div></header>
+<main class="shell">
+  <p id="unit" class="eyebrow"></p>
+  <h1>Breadth-first search</h1>
+  <p class="intro">Visit each node once, one layer at a time.</p>
+  <section class="board" aria-label="Interactive lesson">
+    <div class="lesson">
+      <div class="stage">
+        <div class="legend"><span>Current</span><span>Queued</span><span>Visited</span></div>
+        <canvas role="img" id="graph" aria-label="Traversal graph"></canvas>
+      </div>
+      <p id="caption" aria-live="polite"></p>
+      <div class="transport">
+        <button id="play"><svg viewBox="0 0 24 24"><path id="symbol" d="M7 4L20 12 7 20Z"/></svg><span>Play</span></button>
+        <input type="range" min="1" max="7" value="1" id="seek" aria-label="Lesson step">
+        <span id="count"></span>
+        <button id="previous" class="square" title="Previous step" aria-label="Previous step"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
+        <button id="next" class="square" title="Next step" aria-label="Next step"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+      </div>
+    </div>
+    <section class="challenge" aria-labelledby="question">
+      <div>
+        <p id="turn" class="eyebrow">Your turn</p>
+        <h2 id="question">Which node comes next?</h2>
+        <div id="choices"></div>
+        <p id="feedback" aria-live="polite"></p>
+      </div>
+      <button id="reset"><svg viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2.5 7M3 4v7h7"/></svg>Start over</button>
+    </section>
+  </section>
+  <footer><span>StudyOS · Sample course</span><a href="https://github.com/yorhagengyue/StudyOS">View source <span aria-hidden="true">↗</span></a></footer>
+</main>
+<dialog id="reader" aria-labelledby="resources">
+  <div class="reader-header"><h2 id="resources">Course materials</h2><button class="square" id="close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+  <div id="documents"></div>
+</dialog>
+</body>
+</html>

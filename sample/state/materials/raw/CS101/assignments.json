@@ -1,0 +1,8 @@
+[{
+  "id": 2,
+  "name": "Trace a new route",
+  "description": "Use the same undirected graph. Start at F this time and visit neighbors in alphabetical order. Write down the queue after each visit. Explain why E appears in the queue only once.",
+  "due_at": "2026-09-25T09:00:00Z",
+  "points_possible": 5,
+  "submission_types": ["online_text_entry"]
+}]

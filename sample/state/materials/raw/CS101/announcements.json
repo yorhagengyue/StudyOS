@@ -1,0 +1,6 @@
+[{
+  "id": 3,
+  "title": "How to break a tie",
+  "message": "Read each node’s neighbors in alphabetical order. B and C are both one edge away from A. We put B into the queue first, so B also comes out first. Switching the tie rule would change their order, but both would still come before D.",
+  "posted_at": "2026-09-21T02:00:00Z"
+}]

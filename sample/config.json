@@ -1,0 +1,6 @@
+{
+  "student": {"id": "example", "name": "Sample student"},
+  "courses": {"CS101": {"short": "Algorithms", "color": "#2a44a8", "tools": ["walk"]}},
+  "timezone": "Asia/Singapore",
+  "term": {"week1": "2026-09-07", "weeks": 12, "breakAfterWeek": 6, "breakWeeks": 1}
+}

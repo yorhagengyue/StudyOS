@@ -1,0 +1,8 @@
+Breadth-first search explores one layer at a time. In an unweighted graph, the first time you reach a node gives a shortest route to it by number of edges.
+
+Start by marking the starting node and placing it in a queue. Take the first node out. Mark its unseen neighbors and add them to the back of the queue. Repeat until the queue is empty.
+
+Mark nodes when they enter the queue. If two paths meet at E, the second path finds E already marked.
+
+Edges in this example
+A–B, A–C, B–D, B–E, C–E, C–F, D–G, E–G, F–G

@@ -1,0 +1,75 @@
+:root{--ink:#192138;--muted:#626b7c;--blue:#2a44a8;--line:#dfe3ed;--mist:#f1f4fd;--paper:#f8f9fc;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+body,p,h1,h2{margin:0}
+button,a,input{font:inherit;cursor:pointer;touch-action:manipulation}
+button{border:0;background:none;color:inherit;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:9px;min-height:40px;font-size:14px;font-weight:550}
+button:not(:disabled):hover{background:var(--mist);color:var(--blue)}
+button:disabled{cursor:default;color:#adb5c5}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #677fe3;outline-offset:3px}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline}
+svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.shell{width:min(1100px,90vw);margin:auto}
+header{background:white;border-bottom:1px solid var(--line)}
+.bar,.brand,.transport,.legend,.legend span,footer,.reader-header{display:flex;align-items:center}
+.bar{height:74px}
+.brand{font-size:21px;font-weight:700;letter-spacing:-.8px;gap:8px}
+.brand img{object-fit:contain}
+#course{margin-left:22px;padding:3px 0 3px 22px;border-left:1px solid var(--line);color:var(--muted);font-size:14px}
+#materials{margin-left:auto;border:1px solid var(--line);padding:0 14px;font-size:14px}
+main.shell{padding-top:clamp(32px,6vh,75px)}
+.eyebrow{font-size:12px;letter-spacing:1.65px;text-transform:uppercase;color:var(--blue);font-weight:680;line-height:1.5}
+h1{font-size:clamp(34px,3.45vw,51px);letter-spacing:-.045em;line-height:1.08;margin:10px 0 8px}
+.intro{font-size:18px;line-height:1.5;color:var(--muted)}
+.board{margin-top:30px;border:1px solid #dbe0ea;border-radius:20px;overflow:hidden;background:white;box-shadow:0 6px 26px #13235006;display:grid;grid-template-columns:minmax(0,2.12fr) minmax(270px,1fr)}
+.lesson{min-width:0}
+.stage{padding:23px 22px 0}
+.legend{gap:20px;padding-left:10px;color:var(--muted);font-size:13px}
+.legend span{gap:7px}
+.legend span:before{content:"";width:10px;height:10px;border-radius:50%;background:var(--blue)}
+.legend span:nth-child(2):before{background:#e1e5f5;box-shadow:inset 0 0 0 1px var(--blue)}
+.legend span:nth-child(3):before{background:#d2d6de}
+canvas{display:block;width:100%;height:auto;aspect-ratio:1920/940}
+#caption{font-size:17px;line-height:1.5;min-height:3.7em;padding:0 32px 12px;color:#2c3650}
+.transport{gap:8px;border-top:1px solid var(--line);padding:14px 24px}
+#play{background:var(--blue);color:white;min-width:93px}
+#play:hover,.primary:hover{background:#1d338e;color:white}
+#play svg{fill:currentColor;stroke-width:1.2;width:16px}
+#seek{flex:1;margin:0 12px;min-width:36px;height:34px;accent-color:var(--blue)}
+#count{font-size:14px;white-space:nowrap;color:var(--muted);font-variant-numeric:tabular-nums;padding-right:8px}
+.square{width:40px;flex-shrink:0}
+.square svg{width:21px;height:21px}
+.challenge{border-left:1px solid var(--line);background:#f6f8ff;padding:clamp(24px,3vw,44px) clamp(22px,2.5vw,36px) 24px;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+h2{font-size:clamp(24px,2.2vw,33px);line-height:1.2;letter-spacing:-.032em;margin:13px 0 23px;font-weight:640}
+#choices{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+#choices button{border:1px solid #cbd2e3;background:white;font-size:20px;min-height:52px;box-shadow:0 2px 1px #11184006;color:#202f5c}
+#choices button:hover{border-color:var(--blue);color:var(--blue);background:#edf1ff}
+#choices button.tried{background:#fff3e9;border-color:#d39b75;color:#963801}
+#choices .primary,.primary{grid-column:1/-1;background:var(--blue);color:white;font-size:15px;padding:0 14px;min-height:44px;border:none}
+#feedback{font-size:15px;line-height:1.55;color:#555f76;margin-top:18px;min-height:3.1em}
+#feedback[data-kind=retry]{color:#9b4612}
+#feedback[data-kind=success]{color:#166445}
+#reset{margin-left:-8px;padding:0 8px;align-self:flex-start;color:#596581}
+footer{justify-content:space-between;padding:22px 0 26px;font-size:13px;color:var(--muted)}
+footer a{font-weight:550;color:#424f71}
+dialog{max-width:min(560px,94vw);max-height:86dvh;padding:0 26px 22px;width:100%;background:#fff;border:0;border-radius:18px;color:var(--ink)}
+dialog::backdrop{background:#11192e55}
+.reader-header{justify-content:space-between;padding:18px 0;position:sticky;top:0;background:white}
+.reader-header h2{font-size:25px;margin:0}
+details{border-top:1px solid var(--line)}
+summary{padding:16px 0;font-size:17px;font-weight:600;cursor:pointer}
+summary small{display:block;color:var(--muted);font-size:13px;margin:5px 0 0 18px;font-weight:450}
+details p{margin:0 0 18px;white-space:pre-line;color:#424e64;line-height:1.65;font-size:16px}
+details button{margin:0 0 12px}
+@media(max-width:860px){
+  .shell{width:min(665px,92vw)}.board{grid-template-columns:1fr}.challenge{border:0;border-top:1px solid var(--line);padding:24px;gap:6px}#choices{grid-template-columns:repeat(6,1fr)}.challenge h2{margin:7px 0 16px}#feedback{min-height:0;margin-top:12px}#course{display:none}
+}
+@media(max-width:550px){
+  .shell{width:92vw}.bar{height:59px}.brand{font-size:18px;gap:3px}.brand img{width:34px}
+  #materials{padding:0 9px;font-size:13px;gap:6px;min-height:36px}#materials svg{width:16px}
+  main.shell{padding-top:21px}.eyebrow{font-size:10.5px}h1{font-size:clamp(26px,7.5vw,36px);margin:5px 0 4px}.intro{font-size:15px}.board{margin-top:16px;border-radius:15px}
+  .stage{padding:15px 10px 0}.legend{font-size:12px;gap:15px;justify-content:center;padding:0}
+  canvas{width:100%;max-width:340px;aspect-ratio:1080/1120;margin:auto}
+  #caption{font-size:15px;min-height:4em;padding:0 17px 10px}.transport{padding:10px 12px;gap:3px}#play{min-width:70px;gap:4px}#seek{margin:0 7px}#count{font-size:13px;padding-right:1px}.square{width:34px}
+  .challenge{padding:18px 16px 10px}.challenge h2{font-size:22px;margin:5px 0 14px}#choices{gap:6px}#choices button{min-height:43px;font-size:17px}#feedback{font-size:14px}footer{font-size:12px;padding-top:15px}
+}
